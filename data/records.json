@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T02:45:45.711014",
+  "fetched_at": "2026-12-08T23:53:48.190603",
   "county": "El Paso",
   "source": "El Paso County, TX -- Sheriff Sale Notices + City of El Paso GIS parcels",
   "date_range": {
@@ -45,7 +45,7 @@
         "Has address"
       ],
       "score": 78,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "66723e9d41a03830",
       "content_hash": "84b3b83f477b1be4",
@@ -79,7 +79,7 @@
         "Has address"
       ],
       "score": 75,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "0e0e49b66ed5f0c8",
       "content_hash": "2aecbf3e508f1a51",
@@ -113,7 +113,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "5944e36147a4a255",
       "content_hash": "daed4ce2ffcf15d5",
@@ -147,7 +147,7 @@
         "Has address"
       ],
       "score": 70,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "4d1e9d259cd57f43",
       "content_hash": "6484395b22c7b95f",
