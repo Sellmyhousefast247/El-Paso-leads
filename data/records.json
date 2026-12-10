@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-08T23:53:48.190603",
+  "fetched_at": "2026-12-10T03:54:31.544449",
   "county": "El Paso",
   "source": "El Paso County, TX -- Sheriff Sale Notices + City of El Paso GIS parcels",
   "date_range": {
-    "start": "2026-12-01",
-    "end": "2026-12-08"
+    "start": "2026-12-03",
+    "end": "2026-12-10"
   },
   "total": 4,
   "new_7d": 0,
@@ -24,7 +24,7 @@
       "doc_type": "Tax Foreclosure Sale",
       "cat": "foreclosure",
       "cat_label": "Tax Foreclosure Sale 2026-10-06",
-      "filed": "2026-12-08",
+      "filed": "2026-12-10",
       "owner": "RUBIO ELISEO JR & SARA M",
       "grantee": "",
       "amount": 224374.0,
@@ -45,10 +45,10 @@
         "Has address"
       ],
       "score": 78,
-      "status": "EXISTING",
+      "status": "CHANGED",
       "first_seen": "2026-09-28",
       "rid": "66723e9d41a03830",
-      "content_hash": "84b3b83f477b1be4",
+      "content_hash": "89870b6166cbb80d",
       "cat_code": "TAXFC",
       "absentee": false,
       "out_of_state": false
@@ -58,7 +58,7 @@
       "doc_type": "Sheriff Execution Sale",
       "cat": "foreclosure",
       "cat_label": "Sheriff Sale 2026-10-06",
-      "filed": "2026-12-08",
+      "filed": "2026-12-10",
       "owner": "ESTRADA BRIAN A & LETICIA J & 3",
       "grantee": "",
       "amount": 127031.0,
@@ -79,10 +79,10 @@
         "Has address"
       ],
       "score": 75,
-      "status": "EXISTING",
+      "status": "CHANGED",
       "first_seen": "2026-09-28",
       "rid": "0e0e49b66ed5f0c8",
-      "content_hash": "2aecbf3e508f1a51",
+      "content_hash": "51f5fc84ed4900a8",
       "cat_code": "FC",
       "absentee": true,
       "out_of_state": false
@@ -92,7 +92,7 @@
       "doc_type": "Tax Foreclosure Sale",
       "cat": "foreclosure",
       "cat_label": "Tax Foreclosure Sale 2026-10-06",
-      "filed": "2026-12-08",
+      "filed": "2026-12-10",
       "owner": "VALVERDE ROSA M (ET AL)",
       "grantee": "",
       "amount": 84666.0,
@@ -113,10 +113,10 @@
         "Has address"
       ],
       "score": 73,
-      "status": "EXISTING",
+      "status": "CHANGED",
       "first_seen": "2026-09-28",
       "rid": "5944e36147a4a255",
-      "content_hash": "daed4ce2ffcf15d5",
+      "content_hash": "311a8f6aff018774",
       "cat_code": "TAXFC",
       "absentee": false,
       "out_of_state": false
@@ -126,7 +126,7 @@
       "doc_type": "Sheriff Execution Sale",
       "cat": "foreclosure",
       "cat_label": "Sheriff Sale 2026-10-06",
-      "filed": "2026-12-08",
+      "filed": "2026-12-10",
       "owner": "LOPEZ PATRICIA",
       "grantee": "",
       "amount": 84329.0,
@@ -147,10 +147,10 @@
         "Has address"
       ],
       "score": 70,
-      "status": "EXISTING",
+      "status": "CHANGED",
       "first_seen": "2026-09-28",
       "rid": "4d1e9d259cd57f43",
-      "content_hash": "6484395b22c7b95f",
+      "content_hash": "e0581bd9e45624b9",
       "cat_code": "FC",
       "absentee": false,
       "out_of_state": false
