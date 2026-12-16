@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T06:19:00.938834",
+  "fetched_at": "2026-12-16T21:30:02.041916",
   "county": "El Paso",
   "source": "El Paso County, TX -- Sheriff Sale Notices + City of El Paso GIS parcels",
   "date_range": {
@@ -45,7 +45,7 @@
         "Has address"
       ],
       "score": 75,
-      "status": "NEW",
+      "status": "EXISTING",
       "first_seen": "2026-12-16",
       "rid": "de6ef8c694bc1ef7",
       "content_hash": "d37961032d4771f6",
