@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-17T18:11:56.849205",
+  "fetched_at": "2026-12-18T17:58:07.142357",
   "county": "El Paso",
   "source": "El Paso County, TX -- Sheriff Sale Notices + City of El Paso GIS parcels",
   "date_range": {
-    "start": "2026-12-10",
-    "end": "2026-12-17"
+    "start": "2026-12-11",
+    "end": "2026-12-18"
   },
   "total": 1,
   "new_7d": 1,
@@ -24,7 +24,7 @@
       "doc_type": "Sheriff Execution Sale",
       "cat": "foreclosure",
       "cat_label": "Sheriff Sale 2027-01-05",
-      "filed": "2026-12-17",
+      "filed": "2026-12-18",
       "owner": "TRIEN JOHN H",
       "grantee": "",
       "amount": 149210.0,
@@ -48,7 +48,7 @@
       "status": "CHANGED",
       "first_seen": "2026-12-16",
       "rid": "de6ef8c694bc1ef7",
-      "content_hash": "e20b70a63d76b61e",
+      "content_hash": "75fb1d1090cac16b",
       "cat_code": "FC",
       "absentee": true,
       "out_of_state": false
